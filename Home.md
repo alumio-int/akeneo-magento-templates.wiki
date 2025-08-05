@@ -1,6 +1,6 @@
 # Description
 
-**The Akeneo-Magento2 Template** facilitates seamless product data retrieval from Akeneo and transfers it to Magento2.
+**The Akeneo-Magento 2 Template** facilitates seamless product data retrieval from Akeneo and transfers it to Magento2.
 
 The Template focuses on using Akeneo and Magento2 as target applications with Alumio serving as the middleware to ensure structured data transfer and precise data mapping.
 
@@ -18,7 +18,7 @@ Akeneo v1: https://api.akeneo.com/concepts/products.html
 
 Alumio v3.91-RC1: https://apidocs.alumio.com/ 
 
-Magento2: https://doc.magentochina.org/swagger/
+Magento 2: https://doc.magentochina.org/swagger/
 
 # Business Rules and Assumptions
 
