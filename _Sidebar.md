@@ -30,8 +30,10 @@
 
 * [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Product-Data-from-Alumio-to-Magento.-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/akeneo-magento-templates/wiki/Base-information-setup)
-* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
-* [Configuring the Route: Akeneo Synchronize Products to Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Akeneo-Synchronize-Products-to-Magento)
+* [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
+* [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento)
+* [Configuring the Route: Synchronize Products - Akeneo to Magento (Simple Product)](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento-Simple-Product)
 
 ### The Template Export
 
