@@ -21,3 +21,19 @@ The data flow between systems is as follows:
 * You can check the sync in Magento 2 as 
     * Magento 2 Attribute Set (Store → Attributes → Attribute Set)
     * Magento 2 Attribute (Store → Attributes → Product)
+
+Example of the family and attribute in Alumio task would looks like 
+
+<img width="485" height="787" alt="image" src="https://github.com/user-attachments/assets/1b6f9d30-6587-441a-ac55-d4fa492ddb4c" />
+
+This will then be processed into Magento Attribute set Payload like
+
+<img width="237" height="114" alt="image" src="https://github.com/user-attachments/assets/86bf5b84-630c-4991-ace5-bf194fc41f24" />
+
+Magento Attribute like
+ 
+<img width="426" height="301" alt="image" src="https://github.com/user-attachments/assets/4f5f6670-2daa-431b-8185-5889997474fd" />
+
+And the options like 
+
+<img width="381" height="134" alt="image" src="https://github.com/user-attachments/assets/3e5ceba2-31e3-4454-8183-a65624cf1cc6" />
