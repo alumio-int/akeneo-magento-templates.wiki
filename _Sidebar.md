@@ -26,6 +26,13 @@
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-Simple-Products-from-Akeneo)
 * [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-magento-templates/wiki/Automatic-fetching-complex-product-data-from-Akeneo-to-Alumio)
 
+### Sending Product Data from Alumio to Magento
+
+* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Product-Data-from-Alumio-to-Magento.-Route-Setup)
+* [Base information setup](https://github.com/alumio-int/akeneo-magento-templates/wiki/Base-information-setup)
+* [Configuring the Incoming: Akeneo ‐ Fetch Storage ‐ Product Model Alumio Base](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Akeneo-%E2%80%90-Fetch-Storage-%E2%80%90-Product-Model-Alumio-Base)
+* [Configuring the Route: Akeneo Synchronize Products to Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Akeneo-Synchronize-Products-to-Magento)
+
 ### The Template Export
 
 * [The Template export](https://github.com/alumio-int/akeneo-magento-templates/wiki/The-Template-Export)
