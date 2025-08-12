@@ -34,8 +34,38 @@ Example of Magento attribute option payload looks like this
 <img width="381" height="134" alt="image" src="https://github.com/user-attachments/assets/3e5ceba2-31e3-4454-8183-a65624cf1cc6" />
 
 ### Magento - Convert - Attribute set from Alumio family
+
+This transformer will convert the Alumio family into Magento attribute set payload.
+We set the entity type id and skeleton id to the default 4.
+
+<img width="1093" height="1003" alt="image" src="https://github.com/user-attachments/assets/c16ac042-eb98-471f-92a3-4937f00c7870" />
+
 ### Magento - Check and send - Attribute set
+
+This transformer will create or update the attribute set.
+
+<img width="1093" height="1003" alt="image" src="https://github.com/user-attachments/assets/e8c42749-ebd2-48d9-8728-912b577fa44a" />
+
 ### Magento - Prepare send - Attribute Set Group
+
+This transformer will prepare the attribute set group payload base on the attribute set.
+
+<img width="1058" height="870" alt="image" src="https://github.com/user-attachments/assets/70f4e0eb-5687-4467-922e-f7a76c3b6089" />
+
 ### Magento - Send - Attribute Set Group
+
+This transformer will create the attribute set group if there none created.
+
+<img width="1003" height="957" alt="image" src="https://github.com/user-attachments/assets/13ba7089-7800-462e-b737-ae3468ab5367" />
+
 ### Magento - Prepare send - Attributes Assign to Attribute Set
+
+This transformer will create the payload to assign attribute into the attribute set and attribute set group.
+
+<img width="1047" height="986" alt="image" src="https://github.com/user-attachments/assets/003c02bd-c054-4a9d-9820-938845e1a8be" />
+
 ### Magento - Send - Attributes Assign to Attribute Set
+
+This transformer will assign the attribute into attribute set and attribute set group.
+
+<img width="1047" height="986" alt="image" src="https://github.com/user-attachments/assets/5072c5e9-35be-4333-a269-a34046b34cd3" />
