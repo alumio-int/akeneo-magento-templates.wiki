@@ -10,7 +10,7 @@
 * [Automatic categories synchronization setup
 ](https://github.com/alumio-int/akeneo-magento-templates/wiki/Automatic-categories-synchronization-setup)
 
-### Synchronize Akeneo Families and Attributes to Magento Attribute Sets and Attributes
+### Synchronization of Akeneo Families and Attributes into Magento Attribute Sets and Attributes
 
 * [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Synchronization-Akeneo-families-and-attributes-to-Magento-Attribute-Sets-and-Attributes)
 * [Fetching families and attributes from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-families-and-attributes-from-Akeneo)
