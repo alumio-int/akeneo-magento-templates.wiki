@@ -1,8 +1,8 @@
 # Description 
 
-The task that was created through Incoming "Akeneo - Fetch - Categories" will then processed further by the Route "Synchronize Categories - From Akeneo into Magento" and will be send using this Outgoing.
+The task that is created through Incoming "Akeneo - Fetch - Categories" should be processed further by the Route "Synchronize Categories - From Akeneo into Magento" and will be sent using this Outgoing.
 
-This Outgoing will transform the Alumio Base Categories into Magento one and check to create or to update category with the data from this outgoing previous iteration.
+This Outgoing transforms Alumio Base Categories into Magento 2 categories and checks whether to create or update each category using data from the previous iteration of this Outgoing.
 
 The sending in the Outgoing will be processed by the transformer:
 1. Magento - Prepare convert - Category - Parent from Alumio Base Category.
@@ -10,13 +10,13 @@ The sending in the Outgoing will be processed by the transformer:
 3. Magento - Check and send - Category.
 
 ### Magento - Prepare convert - Category - Parent id from Alumio Base Category.
-  * This transformer will check the parent and map it into Magento id.
+  * This transformer will check the parent and map it into the Magento 2 id.
 
 ### Magento - Convert - Category - from Alumio Base Category.
-  * This transformer will finally convert Category from Alumio Base into Magento.
+  * This transformer will finally convert the Category from Alumio Base into Magento.
 
 ### Magento - Check and send - Category.
-  * This transformer will check current Magento id from previous iteration of this transformer to determine either we need to create or update the category in the Magento System.
-  * Example of creation payload will look like this
+  * This transformer will check the current Magento 2 id from the previous iteration of this transformer to determine whether we need to create or update the category in the Magento 2 System.
+  * Example of creation payload will look like this:
 
 <img width="479" height="268" alt="image" src="https://github.com/user-attachments/assets/1d0b52e9-ed75-46d9-8228-96ef8a8b6038" />
