@@ -1,10 +1,10 @@
 # Description
 
-In the Route "Synchronize Products ‐ Akeneo to Magento Simple Product", there is nothing to set up for the Route. Everything will be automatically converted from the Alumio Base Product schema to the Magento Product schema.
+In the Route "Synchronize Products ‐ Akeneo to Magento Simple Product", there is nothing to set up for the Route. Everything will be automatically converted from the Alumio Base Product schema to the Magento 2 Product schema.
 
 ## List of Transformers
 
-There's quite a list of transformers that are used for the Incoming and Outgoing parts. You can checkthe  table below to see the descriptions and the purpose of the transformers.
+There is a list of transformers that are used for the Incoming and Outgoing parts. You can check the table below to see the descriptions and the purpose of the described transformers.
 
 ### Transformers in the Incoming 
 
@@ -22,4 +22,4 @@ There's quite a list of transformers that are used for the Incoming and Outgoing
 | Name | Description |
 | ------------- | ------------- |
 | Transformers: Magento - Product - Convert from Alumio Base Product - Conditional  | This Transformer Checks Whether the product retrieved has children or not before mapping. |
-| Magento - Send - Poducts (Wrapper)  | Send the Products into Magento (Wrapper) when there're childrens in Akeneo product |
+| Magento - Send - Products (Wrapper)  | Send the Products into Magento 2 (Wrapper) when there are children in the Akeneo product |
