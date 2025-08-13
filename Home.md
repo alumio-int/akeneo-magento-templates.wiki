@@ -4,8 +4,7 @@
 
 The Template focuses on using Akeneo and Magento 2 as target applications with Alumio serving as the middleware to ensure structured data transfer and precise data mapping.
 
-<img width="754" alt="Screenshot 2025-07-03 at 09 41 01" src="https://github.com/user-attachments/assets/ab2e09cf-0238-4c95-af86-8097f0bbae66" />
-
+<img width="755" height="221" alt="Screenshot 2025-08-13 at 10 26 28" src="https://github.com/user-attachments/assets/9d34a0bd-32fa-4f2e-a104-a1723a3b6e28" />
 
 
 **Data mapping** includes the following structure:
