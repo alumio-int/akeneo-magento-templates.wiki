@@ -26,7 +26,7 @@
 * [Fetching Simple Products from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-Simple-Products-from-Akeneo)
 * [Automatic fetch complex product data from Akeneo to Alumio](https://github.com/alumio-int/akeneo-magento-templates/wiki/Automatic-fetching-complex-product-data-from-Akeneo-to-Alumio)
 
-### Sending Product Data from Alumio to Magento
+### Sending Product Data from Alumio to Magento 2
 
 * [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Product-Data-from-Alumio-to-Magento.-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/akeneo-magento-templates/wiki/Base-information-setup)
