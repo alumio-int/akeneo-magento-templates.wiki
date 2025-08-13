@@ -1,5 +1,5 @@
 # Description
-This guide provides step-by-step instructions on exporting the Akeneo to Magento 2 Template in Alumio.
+This guide provides step-by-step instructions on exporting the Akeneo-Magento 2 Template in Alumio.
 
 # Guide
 
