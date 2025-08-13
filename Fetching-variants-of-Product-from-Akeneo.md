@@ -54,7 +54,7 @@ This Incoming will not create any task but will update the storage of **"Akeneo 
 ### Akeneo - Convert - Product - To Alumio Base product
 
 * This transformer will convert Akeneo product data into Alumio base product data.
-* Example of the Alumio base product data looks like:
+* Example of the Alumio base product data looks as follows:
 
 <img width="275" alt="Screenshot 2025-02-07 at 16 45 27" src="https://github.com/user-attachments/assets/c7cadeb6-c811-4a4b-85fb-79f086428d3b" />
 
