@@ -13,7 +13,7 @@ Here is a list of transformers inside the described Outgoing to send:
 5. Magento - Prepare send - Attribute Set Group
 6. Magento - Send - Attribute Set Group
 7. Magento - Prepare send - Attributes Assign to Attribute Set
-8. Magento - Send - Attributes Assign to Attribute Set
+8. Magento - Send - Attributes Assign to Attribute Set.
 
 ### Magento - Convert - Attributes from Alumio Base Family
 
