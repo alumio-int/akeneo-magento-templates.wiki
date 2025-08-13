@@ -15,9 +15,9 @@ The Template focuses on using Akeneo and Magento 2 as target applications with A
 
 Akeneo v1: https://api.akeneo.com/concepts/products.html 
 
-Alumio v3.91-RC1: https://apidocs.alumio.com/ 
+Alumio v3.95-RC1: https://apidocs.alumio.com/ 
 
-Magento 2: https://doc.magentochina.org/swagger/
+Magento 2, v2.4.8-p1: https://doc.magentochina.org/swagger/
 
 # Business Rules and Assumptions
 
