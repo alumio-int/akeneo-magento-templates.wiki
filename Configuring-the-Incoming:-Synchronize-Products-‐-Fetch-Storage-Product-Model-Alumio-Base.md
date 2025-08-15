@@ -5,7 +5,7 @@ In the Incoming section of data synchronization from the Alumio schema to the Ma
 
 * Open the transformer inside the incoming configurations "Akeneo to Magento - Products - Filter By Previous storage entities".
 
-<img width="920" height="820" alt="image" src="https://github.com/user-attachments/assets/0ffd830f-a761-4163-bc49-86c0954bb30b" />
+<img width="1234" height="730" alt="image" src="https://github.com/user-attachments/assets/8f6430be-b426-4a58-a3f6-a6c9dc047237" />
 
 * Go to the storage “Akeneo to Magento 2 - Products - Delta Storage”.
 
