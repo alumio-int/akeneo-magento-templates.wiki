@@ -11,7 +11,7 @@ This guide provides step-by-step instructions on exporting the Akeneo-Magento 2 
 
 * Pick up the Scheduler for export. Currently, 8 Schedulers can be exported, as displayed below.
 
-<img width="1927" height="857" alt="image" src="https://github.com/user-attachments/assets/3b6d33ed-3d89-4a74-b0d8-52103e503944" />
+<img width="1760" height="826" alt="image" src="https://github.com/user-attachments/assets/3ebc87b2-effb-46bc-9b21-fe603f471428" />
 
 * You can export a single or multiple schedulers. 
 
@@ -21,7 +21,7 @@ This guide provides step-by-step instructions on exporting the Akeneo-Magento 2 
 
 2. To export multiple Schedulers,  mark the checkbox **Scheduler > Export (top right).**
 
-<img width="679" height="720" alt="image" src="https://github.com/user-attachments/assets/5389352c-82e7-4a44-8403-a25c5f85c9b3" />
+<img width="687" height="550" alt="image" src="https://github.com/user-attachments/assets/bad231b7-4cbc-429e-aa0d-b47cea78200b" />
 
 * A .ndjson file will be downloaded.
 
