@@ -28,12 +28,12 @@
 
 ### Sending Product Data from Alumio to Magento 2
 
-* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Product-Data-from-Alumio-to-Magento.-Route-Setup)
+* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Product-Data-from-Alumio-to-Magento-2.-Route-Setup)
 * [Base information setup](https://github.com/alumio-int/akeneo-magento-templates/wiki/Base-information-setup)
 * [Configuring the Incoming: Synchronize Products ‐ Fetch Storage Product Model Alumio Base](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Synchronize-Products-%E2%80%90-Fetch-Storage-Product-Model-Alumio-Base)
 * [Configuring the Incoming: Akeneo - Fetch - Simple products or products without parent](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Incoming:-Akeneo-Fetch-Simple-Products-or-Product-Without-Parent)
-* [Configuring the Route: Synchronize Products ‐ Akeneo to Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento)
-* [Configuring the Route: Synchronize Products - Akeneo to Magento (Simple Product)](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento-Simple-Product)
+* [Configuring the Route: Synchronize Products ‐ Akeneo to Magento 2](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento-2)
+* [Configuring the Route: Synchronize Products - Akeneo to Magento 2 (Simple Product)](https://github.com/alumio-int/akeneo-magento-templates/wiki/Configuring-the-Route:-Synchronize-Products-%E2%80%90-Akeneo-to-Magento-2-Simple-Product)
 
 ### The Template Export
 
