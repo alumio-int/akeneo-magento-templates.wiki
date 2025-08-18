@@ -13,7 +13,7 @@ The sending in the Outgoing will be processed by the transformer:
   * This transformer will check the parent and map it into the Magento 2 id.
 
 ### Magento - Convert - Category - from Alumio Base Category.
-  * This transformer will finally convert the Category from Alumio Base into Magento.
+  * This transformer will finally convert the Category from Alumio Base into Magento 2.
 
 ### Magento - Check and send - Category.
   * This transformer will check the current Magento 2 id from the previous iteration of this transformer to determine whether we need to create or update the category in the Magento 2 System.
