@@ -1,9 +1,9 @@
 # Description
-In the Incoming section of data synchronization from the Alumio schema to the Magento 2 system, for the first run, minimal setup is required. The key configuration to adjust is to make sure that the delta storage is empty inside this "Akeneo to Magento 2 - Products - Filter By Previous storage entities" transformer.
+In the Incoming section of data synchronization from the Alumio schema to the Magento 2 system, for the first run, minimal setup is required. The key configuration to adjust is ensuring that the delta storage is empty within the "Akeneo to Magento 2 - Products - Filter By Previous storage entities" transformer.
 
 * Navigate to Incoming and locate the  **“Synchronize Products - Akeneo to Magento 2 - Fetch Storage Product Model Alumio Base”** configuration.
 
-* Open the transformer inside the incoming configurations "Akeneo to Magento - Products - Filter By Previous storage entities".
+* Open the transformer inside the incoming configurations "Akeneo to Magento 2 - Products - Filter By Previous storage entities".
 
 <img width="1234" height="730" alt="image" src="https://github.com/user-attachments/assets/8f6430be-b426-4a58-a3f6-a6c9dc047237" />
 
