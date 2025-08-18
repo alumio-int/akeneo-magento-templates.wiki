@@ -14,7 +14,7 @@ The data flow between systems is as follows:
 * Alumio processed the task data to be suited to Magento using the Outgoing **"Magento - Send - Category"**.
 * The data is further sent into Magento as a category. (Catalog -> Categories)
 
-An example of the payload to Magento 2 looks like this
+An example of the payload to Magento 2 looks like this:
 
 <img width="479" height="268" alt="image" src="https://github.com/user-attachments/assets/1d0b52e9-ed75-46d9-8228-96ef8a8b6038" />
 
