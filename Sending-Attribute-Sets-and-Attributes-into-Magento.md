@@ -1,6 +1,6 @@
 # Description 
 
-In Alumio, go to **"Integrations → Route → Synchronize Akeneo Families and Attributes to Magento Attributes Sets and Attributes"**
+In Alumio, go to **"Integrations → Route → Synchronize Akeneo Families and Attributes to Magento Attributes Sets and Attributes"**.
 Then go to the outgoing **"Magento - Send - Attribute Sets and Attributes"**.
 
 This Outgoing will transform the Alumio base families and attributes into Magento 2 attribute sets, attribute groups and attributes. It will also check the previous iteration to determine whether to create or update.
