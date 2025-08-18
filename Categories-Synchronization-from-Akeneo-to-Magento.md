@@ -12,7 +12,7 @@ The data flow between systems is as follows:
 * A category created or updated inside the  Akeneo system. (Settings -> Categories)
 * Alumio catches the change from the Incoming **"Akeneo - Fetch - Categories"** and creates a task.
 * Alumio processed the task data to be suited to Magento using the Outgoing **"Magento - Send - Category"**.
-* The data is further sent into Magento as a category. (Catalog -> Categories)
+* The data is further sent into Magento 2 as a category. (Catalog -> Categories)
 
 An example of the payload to Magento 2 looks like this:
 
