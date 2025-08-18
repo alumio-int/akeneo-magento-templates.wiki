@@ -19,7 +19,7 @@ There is a transformer inside the Incoming before processing this family:
 
 The step inside this transformer is as follows:
 1. It is called the transformer **"Akeneo - Fetch and update storage - Family Variants - Axes"** to determine the super attribute that would translate to an attribute that is required and is filterable in Magento 2.
-2. It will transform the family structure into Alumio Base by calling the transformer **"Akeneo - Prepare convert - Labels - To localizations"** and **"Akeneo - Convert - Family to Alumio Base"**
+2. It will transform the family structure into Alumio Base by calling the transformer **"Akeneo - Prepare convert - Labels - To localizations"** and **"Akeneo - Convert - Family to Alumio Base"**.
 3. After we convert the family, we need to get the attribute data that is attached to this family. We do it by:
    * **"Akeneo - Fetch - Attribute by code"** this transformer will fetch the attribute data from Akeneo.
    * **"Akeneo - Prepare convert - Labels - To localizations"** this transformer will prepare the labels in Alumio Base.
