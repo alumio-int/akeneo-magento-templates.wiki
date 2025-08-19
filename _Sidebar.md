@@ -4,7 +4,7 @@
 
 ### Synchronization of Categories
 
-* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Categories-Synchronization-from-Akeneo-to-Magento)
+* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Categories-Synchronization-from-Akeneo-to-Magento-2)
 * [Fetching categories from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-categories-from-Akeneo)
 * [Sending category into Magento 2](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-categories-to-Magento-2)
 * [Automatic categories synchronization setup
