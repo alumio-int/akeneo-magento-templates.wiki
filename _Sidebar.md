@@ -12,7 +12,7 @@
 
 ### Synchronization of Akeneo Families and Attributes into Magento Attribute Sets and Attributes
 
-* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Synchronization-of-Akeneo-Families-and-Attributes-into-Magento-Attribute-Sets-and-Attributes)
+* [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Synchronization-of-Akeneo-Families-and-Attributes-into-Magento-2-Attribute-Sets-and-Attributes)
 * [Fetching families and attributes from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-families-and-attributes-from-Akeneo)
 * [Fetching Attributes from Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-product-types-from-Magento)
 * [Sending Attribute Sets and Attributes into Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Attribute-Sets-and-Attributes-into-Magento)
