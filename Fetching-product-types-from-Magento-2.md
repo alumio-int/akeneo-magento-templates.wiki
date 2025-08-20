@@ -1,6 +1,6 @@
 # Description
 
-In Alumio, go to **"Integrations → Incoming → Magento - Fetch - Attributes"**
+In Alumio, go to **"Integrations → Incoming → Magento 2 - Fetch - Attributes"**
 
 Magento 2 stores have default attributes that can cause issues during attribute synchronization.
 To prevent duplication of attributes with the same code, we first fetch the existing attributes from the Magento 2 system.
