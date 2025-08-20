@@ -14,8 +14,8 @@
 
 * [Introduction](https://github.com/alumio-int/akeneo-magento-templates/wiki/Synchronization-of-Akeneo-Families-and-Attributes-into-Magento-2-Attribute-Sets-and-Attributes)
 * [Fetching families and attributes from Akeneo](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-families-and-attributes-from-Akeneo)
-* [Fetching Attributes from Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-product-types-from-Magento)
-* [Sending Attribute Sets and Attributes into Magento](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Attribute-Sets-and-Attributes-into-Magento)
+* [Fetching Attributes from Magento 2](https://github.com/alumio-int/akeneo-magento-templates/wiki/Fetching-product-types-from-Magento-2)
+* [Sending Attribute Sets and Attributes into Magento 2](https://github.com/alumio-int/akeneo-magento-templates/wiki/Sending-Attribute-Sets-and-Attributes-into-Magento-2)
 * [Automatic Attribute Sets and Attributes synchronization setup](https://github.com/alumio-int/akeneo-magento-templates/wiki/Automatic-Attribute-Sets-and-Attributes-synchronization-setup)
 
 ### Fetching Product Data from Akeneo to Alumio
