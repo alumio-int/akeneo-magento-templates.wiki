@@ -9,6 +9,8 @@ The Template focuses on using Akeneo and Magento 2 as target applications with A
 
 **Data mapping** includes the following structure:
 
+<img width="811" height="679" alt="Screenshot 2025-10-08 at 12 14 07" src="https://github.com/user-attachments/assets/943a21d9-9d80-4242-9115-f5f278935ccc" />
+
 
 
 **API Documentation:**
